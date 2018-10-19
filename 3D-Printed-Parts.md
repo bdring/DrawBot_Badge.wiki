@@ -1,5 +1,9 @@
 # Here are some tips on the parts
 
+## STL files
+
+[Located here.](https://github.com/bdring/DrawBot_Badge/tree/master/SourceFiles/STL)
+
 ## Material
 
 I printed all parts in cheap PLA.  I also printed several sets of the linkages in NylonX from Matterhackers, but while they looked beautiful, they did not appear to be much stronger.
