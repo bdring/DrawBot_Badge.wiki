@@ -1,0 +1,1 @@
+![controller pinout](http://www.buildlog.net/blog/wp-content/uploads/2018/10/pinout2.jpg)
