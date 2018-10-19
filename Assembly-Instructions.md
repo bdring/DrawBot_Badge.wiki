@@ -81,7 +81,7 @@ The drawing machine will produce better results if it is calibrated. The calibra
 
 Send G0 X-28.7 Y56.9 Z0. The arm should point down. If not, send $130=xxx, where xxx is a compensation percentage. If the angle it moved is less than 90 degrees enter a number greater than 100, like $130=102. A number less than 100 would reduce the angle it moved. The goal is to get it to point directly down.
 
-Servo B: Send G0 X4.8 Y 58.6 Z0 The arm should point directly to the right (0 degress). If not adjust with $101=xxx, where xxx is a percentage. Once that is good send G0 X53.8 Y 48.6 Z0. The servo should point up. If not send $131=xxx, where xxx is a percentage.
+**Servo B:** Send G0 X4.8 Y 58.6 Z0 The arm should point directly to the right (0 degress). If not adjust with $101=xxx, where xxx is a percentage. Once that is good send G0 X53.8 Y 48.6 Z0. The servo should point up. If not send $131=xxx, where xxx is a percentage.
 
 
 
