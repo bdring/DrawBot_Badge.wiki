@@ -1,5 +1,7 @@
 # Using Easel with the DrawBot Badge
 
+TL;DR ([watch the video](https://www.youtube.com/watch?v=7gyvhgJev4M)) 
+
 Easel is a very simple CAM program, create by Inventables, that runs entirely in a browser. The basic version is free and we will only need the basic features. Easel is designed for 3D Carving (routing) using an attached machine, but we can use it to create drawing files and download the g-code.
 
 ## Create an Account.
@@ -31,6 +33,10 @@ The cut settings should be as shown in the image below. The bit really does not 
 ## Creating the cut file:
 
 Click the Machine menu, then the advanced link on that menu. Now click Generate g-code. It should generate the g-code, then give you button to download the code.
+
+## Video
+
+[Here is a video version of above](https://www.youtube.com/watch?v=7gyvhgJev4M)
 
 
 
