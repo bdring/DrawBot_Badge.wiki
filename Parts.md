@@ -8,5 +8,12 @@ You should be able to get better quality with a digital version, but they are qu
 
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2018/10/micro-servo-mg90s-tower-pro.jpg" width="250">
 
+The wire color order is shown in the image below.
+- Brown = Ground
+- Redish = +5V
+- Yellowish = Signal (PWM)
+
+<img src="http://www.buildlog.net/blog/wp-content/uploads/2018/10/20181020_133905.jpg" width="600">
+
 
 
