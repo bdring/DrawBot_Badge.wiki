@@ -16,7 +16,7 @@ To get you started with the correct settings, I have created a template. Click o
 
 ### Artwork:
 
-Artwork can be drawn in Easel or you can import SVG files. All artwork must be Outline,not Fill and the depth should be 1mm.
+Artwork can be drawn in Easel or you can import SVG files. All artwork must be Outline, not Fill and the depth should be 1mm.
 
 ![](http://www.buildlog.net/blog/wp-content/uploads/2018/10/easel_outlines.png)
 
@@ -24,7 +24,7 @@ Artwork can be drawn in Easel or you can import SVG files. All artwork must be O
 
 ### Cut Settings:
 
-The cut setting should be as shown in the image below. The bit really does not matter because we are cutting On Path, but the preview will look best if the bit diameter is similar to a pen tip like 1/32 in.
+The cut settings should be as shown in the image below. The bit really does not matter because we are cutting On Path, but the preview will look best if the bit diameter is similar to a pen tip like 1/32 in.
 
 ![](http://www.buildlog.net/blog/wp-content/uploads/2018/10/easel_cut_settings.png)
 
