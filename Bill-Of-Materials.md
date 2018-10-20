@@ -11,7 +11,7 @@
 | Z Cam                       | 1    | [3D Printed](https://github.com/bdring/DrawBot_Badge/tree/master/SourceFiles/STL) |
 | Screw Knob                  | 1    | 3[3D Printed](https://github.com/bdring/DrawBot_Badge/tree/master/SourceFiles/STL) |
 | Controller PCB              | 1    |                 |
-| Micro Servo                 | 3    | Tower Pro MG90S |
+| Micro Servo                 | 3    | [Tower Pro MG90S](https://github.com/bdring/DrawBot_Badge/wiki/Parts) |
 | M3 Flat Washer              | 1    | [McMaster 93475A210](https://www.mcmaster.com/93475a210)  |
 | 3mm Bearing                 | 3    | Generic 623ZZ [Amazon](http://a.co/d/5ZIg2BQ)            |
 | M3 x 10mm Button Head Screw | 2    | [McMaster 92095A182](https://www.mcmaster.com/92095a182) |
