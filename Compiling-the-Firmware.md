@@ -1,0 +1,8 @@
+## Compiling Firmware
+
+The code should be compiled using the latest Arduino IDE. [Follow instructions](https://github.com/espressif/arduino-esp32) here on how to setup ESP32 in the IDE. The choice was made to use the Arduino IDE over the ESP-IDF to make the code a little more accessible to novices trying to compile the code. Be sure to use the latest Arduino IDE and ESP files.
+
+### Copy Libraries
+
+There are some libraries that must be added to the Arduino IDE. Copy the folders in the Libraries to the libraries folder in your Arduino folder on your computer. Typically some like "...\Documents\Arduino\libraries" on a Windows computer.
+
