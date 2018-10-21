@@ -8,7 +8,7 @@ Easel is a very simple CAM program, create by Inventables, that runs entirely in
 
 Go to ease.inventables.com. Create an account. You need to create an account because all of the work is stored in the cloud under your user name. Don't worry, they are not evil. I know, I used to work there for many years.
 
-## Use my Template.
+## [Use my Template](http://easel.inventables.com/projects/zxP_oNzjVdoeSeBbZ5rzTw)
 
 To get you started with the correct settings, I have created a template. Click on [this link](http://easel.inventables.com/projects/zxP_oNzjVdoeSeBbZ5rzTw) to open the template. The template will look something like this. The panes will likely be zoomed a little differently. You should click on the notification in the upper right to create a copy you can edit and save.
 
