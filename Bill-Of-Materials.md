@@ -19,3 +19,13 @@
 | M5 x 10mm Socket Head Screw | 1    | [McMaster 91290a224](https://www.mcmaster.com/91290a224) |
 |                             |      |                 |
 
+PCBA BOM (workin' on it)
+
+| Ref Des | Description                 | Qty  | Source          |
+| ---- | --------------------------- | ---- | --------------- |
+| U1 | CPU       | 1    | Espressif ESP-WROOM-32 |                |
+| U2, U3, U4 | Stepper Motor Driver | 3 | TI DRV8825 |
+| U5 | USB Transceiver | 1 | Silicon Labs CP2102 |
+| U6 | 3.3V LDO Regulator | 1 | |
+| U7 | DC-DC P/S Controller | 1 | MP1584EN |
+
