@@ -4,5 +4,9 @@ The code should be compiled using the latest Arduino IDE. [Follow instructions](
 
 ### Copy Libraries
 
-There are some libraries that must be added to the Arduino IDE. Copy the folders in the Libraries to the libraries folder in your Arduino folder on your computer. Typically some like "...\Documents\Arduino\libraries" on a Windows computer.
+There are some libraries that must be added to the Arduino IDE. Copy the folders in the Libraries to the libraries folder in your Arduino folder on your computer. Typically some folder like "...\Documents\Arduino\libraries" (Windows computer).
+
+### WebUI
+
+If you use the WebUI, it will ask you for this file..."index.html.gz". It is in the data file of the firmware folder.
 
