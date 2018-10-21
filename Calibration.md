@@ -2,6 +2,22 @@
 
 The drawing machine will produce better results if it is calibrated. The calibration compensates for linkages not mounted to the servos at the proper angle and for the PWM/degree inaccuracies that servos have. You will send the machine to locations where the arms should be at known angles. Compensation values will be entered into the machine settings if the angles are not right. The values are hacked into existing but unused (for badge) settings in the Grbl firmware when it is in badge mode.
 
+### $$ Settings
+
+Grbl has a settings menu. We will be tweaking setting values to calibrate the servos. Send $$ using a serial terminal to see the current settings. [The default meaning of these numbered settings is here](https://github.com/bdring/Grbl_Esp32/blob/master/doc/csv/setting_codes_en_US.csv). 
+
+You change a setting by sending $xxx=nnn. For example: Send $100=105 to change setting 100 to 105. If you want to reset to all the defaults send $RST=$
+
+I did not want to add badge specific settings, because hopefully one day you will use the controller to control a real CNC machine. I used existing settings that have a different function in badge mode.
+
+| Setting Number                 | Normal Function  | Badge Function          |
+| --------------------------- | ---- | --------------- |
+| $6 | probe pin invert |Badge mode (1=on / 2=off)  |
+| $100 | X steps/mm | Servo A Calibration 1 |
+| $101 | X Max travel | Servo A Calibration 2 |
+| $130 | Y steps/mm | Servo B Calibration 1 |
+| $131 | Y Max travel | Servo B Calibration 2 |
+
 ### Servo A
 
 This is the servo closest to the drawing area. Using a serial terminal send the following command. **G0 X40.48 Y47.45 Z0**. The arm attached to servo A should be pointing directly to the right (0 degrees). If it is not, send a command $100=xxx, where xxx is a compensation percentage. $100=101 would 101%, or a 1% positive (up) compensation. $100=99 would be a negative 1% (down) compensation. It should be between 85 to 115. Any more and it is better to remount the arm.
