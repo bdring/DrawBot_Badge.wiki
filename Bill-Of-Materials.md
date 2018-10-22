@@ -1,4 +1,10 @@
+## Tools Required
 
+* 1.5mm Hex Screwdriver or L wrench
+* 2.0mm Hex Screwdriver or L Wrench
+* Phillips Screwdriver No. 1 tip
+
+## DrawBot Parts
 
 | Description                 | Qty  | Source          |
 | --------------------------- | ---- | --------------- |
@@ -19,7 +25,7 @@
 | M5 x 10mm Socket Head Screw | 1    | [McMaster 91290a224](https://www.mcmaster.com/91290a224) |
 |                             |      |                 |
 
-PCBA BOM (workin' on it)
+## PCBA BOM (workin' on it)
 
 | Ref Des | Description                 | Qty  | Source          |
 | ---- | --------------------------- | ---- | --------------- |
