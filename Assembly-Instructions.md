@@ -6,6 +6,8 @@
 
 You will be assembling one of the world's smallest drawing machines, so all the parts will be tight and have limited access for fingers. It is very important to follow the instructions. Out of sequence assembly is not possible in most steps and you will have to disassemble and restart. Most screws thread into 3D printed parts, so be careful not to over tighten and strip them. You only need to get them snug. The friction of the plastic will keep them from loosening.
 
+Avoid manually rotating the servos. This is hard on the tiny gears and on the linkages.
+
 Included in the kit is a card listing some access information and passwords unique to your badge. Try not to lose this, but I have a master list in case you do.
 
 ## Powering Badge (Important)
