@@ -71,7 +71,7 @@ The ESP32 gets slightly warm in use, so I added a few vents to prevent the enclo
 
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2018/10/20181018_144514.jpg" width="600">
 
-**Attach Remaining Linkages:** Attach the rest of the linkages as shown in the image below using (2) M3x10mm, (1) M3x14mm and (1) M3 washer. Notice that the bearings are all pressed in from the bottom in the orientation sown. Be sure to assemble them that way.
+**Attach Remaining Linkages:** Attach the rest of the linkages as shown in the image below using (2) M3x10mm, (1) M3x14mm and (1) M3 washer. Notice that the bearings are all pressed in from the bottom in the orientation sown. Be sure to assemble them that way. The longer, 14mm screw goes into the middle of the pen arm.
 
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2018/10/linkages.jpg" width="600">
 
