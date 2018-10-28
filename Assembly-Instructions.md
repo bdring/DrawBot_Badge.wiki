@@ -16,7 +16,7 @@ The DrawBot badge can be powered via USB, 9-24VDC (12V recommended) barrel conne
 
 The battery connection and USB only supply low voltage power, so only the 3.3v and 5V stuff will work. The DrawBot is fine with that. If you want to use the stepper drivers, power FET or laser connectors, you must use a wall wart connector of 9-24VDC
 
-The power draw maxes out a little about 200mA while drawing. The idle current is also pretty high with the ESP32 radios on. It is not best to leave it powered when not in use. The startup current cause some problems with  
+A typical USB connection does not have enough power to run the badge with servos.  If you using the USB for serial control, you should have a battery or barrel connection to power. Some high current USB battery chargers will power the badge.
 
 The ESP32 gets slightly warm in use, so I added a few vents to prevent the enclosure from blocking all cooling.
 
