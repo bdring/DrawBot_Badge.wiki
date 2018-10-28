@@ -27,3 +27,5 @@ Send **G0 X-28.7 Y56.9 Z0**. The arm should point down. If not, send $130=xxx, w
 ## Servo B
 
 Send **G0 X4.8 Y 58.6 Z0** The arm should point directly to the right (0 degress). If not adjust with $101=xxx, where xxx is a percentage. Once that is good send **G0 X53.8 Y 48.6 Z0**. The servo should point up. If not send $131=xxx, where xxx is a percentage.
+
+**Note:** Do you best, but be aware, these are really cheap servos and the calibration will probably drift.
