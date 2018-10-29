@@ -10,3 +10,6 @@ There are some libraries that must be added to the Arduino IDE. Copy the folders
 
 If you use the WebUI, it will ask you for this file..."index.html.gz". It is in the data file of the firmware folder.
 
+## First Run
+
+You will get an **error 7** on the first run of the code, if you happen to have a serial terminal open you will see it. It is trying to load saved settings, which don't exist, so it loads defaults.
