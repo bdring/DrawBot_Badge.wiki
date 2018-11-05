@@ -2,14 +2,14 @@ The Hackaday Workshop version is a full CNC controller with many features that a
 
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2018/11/20181105_073108.jpg" width="250">
 
-The I/O had to changed when going to the more complex badge, so you need to change this from the default.
+The I/O had to changed when going to the more complex badge, so you need to change this from the default. It should be this...
 
-Change this section to look like this...
 ```
-// select which PCB i/o mapping to use (ONLY ONE should be uncommented)
-//#define WORKSHOP_PCB
-#define SIMPLE_PCB
+#define SERVO_A_PIN 		GPIO_NUM_16
+#define SERVO_B_PIN 		GPIO_NUM_5
+#define SERVO_C_PIN 		GPIO_NUM_19
 ```
+
 
 ## Errata: 
 
