@@ -10,6 +10,8 @@ Avoid manually rotating the servos. This is hard on the tiny gears and on the li
 
 Included in the kit is a card listing some access information and passwords unique to your badge. Try not to lose this, but I have a master list in case you do.
 
+The servos come with a little bag of parts. You only need the (1) 2.6mm x 0.45 screw in each bag to attached the arms to the servos. The rest of the parts and screws will not be used. 
+
 ## Powering Badge (Important)
 
 The DrawBot badge can be powered via USB, 9-24VDC (12V recommended) barrel connector or the 3 pin battery connector. The USB can always be connected, but only use one of the battery or barrel connector at a time. 
