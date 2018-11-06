@@ -10,6 +10,9 @@ The I/O had to changed when going to the more complex badge, so you need to chan
 #define SERVO_C_PIN 		GPIO_NUM_19
 ```
 
+## Parts
+
+All parts are the same except for the base. You should use "drawbadge_base_simple.stl". This allows clearance for the USB connector.
 
 ## Errata: 
 
