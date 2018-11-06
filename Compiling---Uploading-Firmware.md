@@ -2,10 +2,6 @@
 
 Use the most current Arduino IDE and the most current [Espressif arduino-esp32](https://github.com/espressif/arduino-esp32) files. Use their instructions for setup.
 
-Under Tools select the following options:
-
-![](http://www.buildlog.net/blog/wp-content/uploads/2018/11/badge_compile_settings.jpg)
-
 
 ## Uploading
 
