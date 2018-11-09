@@ -8,7 +8,7 @@ There are some libraries that must be added to the Arduino IDE. Copy the folders
 
 ### WebUI
 
-If you use the WebUI, it will ask you for this file..."index.html.gz". It is in the data file of the firmware folder.
+If you use the WebUI, it will ask you for this file..."index.html.gz". It is in [this folder](https://github.com/bdring/DrawBot_Badge/tree/master/DrawBot_Badge/data).
 
 ## First Run
 
