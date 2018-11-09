@@ -8,7 +8,16 @@ There are some libraries that must be added to the Arduino IDE. Copy the folders
 
 ### WebUI
 
-If you use the WebUI, it will ask you for this file..."index.html.gz". It is in [this folder](https://github.com/bdring/DrawBot_Badge/tree/master/DrawBot_Badge/data).
+When you first try to use the WebUI, you will get this screen.
+
+***
+
+<img src="http://www.buildlog.net/blog/wp-content/uploads/2018/11/load_webui.jpg" width="600">
+
+***
+The file, "index.html.gz". It is in [this folder](https://github.com/bdring/DrawBot_Badge/tree/master/DrawBot_Badge/data).
+
+After loading the file, refresh your browser. If you reload firmware, you typically don't need to reload "index.htnl.gz". If you want to upload a new version of "index.html.gz", use the green folder icon on the ESP32 tab of the WebUI.
 
 ## First Run
 
