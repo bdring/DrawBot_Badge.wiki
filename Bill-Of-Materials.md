@@ -25,5 +25,6 @@
 | M3 x 14mm Button Head Screw | 3    | [McMaster 92095A168](https://www.mcmaster.com/92095a168) |
 | M5 x 10mm Socket Head Screw | 1    | [McMaster 91290a224](https://www.mcmaster.com/91290a224) |
 | M3 x 8mm Self Tapping Screw | 6    |  [Amazon](http://a.co/d/5a6REEp)               |
+| M2 x 6mm Self Tapping Screw | 6    |  [Amazon](http://a.co/d/cdCeaDA)               |
 
 
