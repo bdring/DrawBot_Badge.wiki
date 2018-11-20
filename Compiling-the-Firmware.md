@@ -8,6 +8,14 @@ Bluetooth and all wifi options are now compiled into one large firmware. You nee
 
 There are some libraries that must be added to the Arduino IDE. Copy the folders in the Libraries to the libraries folder in your Arduino folder on your computer. Typically some folder like "...\Documents\Arduino\libraries" (Windows computer).
 
+### Select the Badge Type
+
+There are two types of DrawBot Badges. You must uncomment the one you are using. 
+```
+#define CPU_MAP_WORKSHOP_PCB // this is the badgebot from the hackaday workshop
+//#define CPU_MAP_SIMPLE_PCB
+```
+
 ### WebUI
 
 When you first try to use the WebUI, you will get this screen.
